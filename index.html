@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Rakhi Khanduri ❤️</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#ff6a88,#ff99ac);
+  font-family:Arial;
+}
+.box{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
+  width:300px;
+}
+button{
+  padding:10px 25px;
+  font-size:18px;
+  border:none;
+  border-radius:8px;
+  margin:10px;
+}
+#yes{
+  background:#4CAF50;
+  color:white;
+}
+#no{
+  background:#f44336;
+  color:white;
+  position:absolute;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+  <h2>Rakhi Khanduri ❤️</h2>
+  <p>Will you say YES to me?</p>
+  <button id="yes" onclick="yes()">Yes</button>
+  <button id="no">No</button>
+</div>
+
+<script>
+const no = document.getElementById("no");
+no.addEventListener("mouseover",move);
+no.addEventListener("touchstart",move);
+
+function move(){
+  no.style.left = Math.random()*(window.innerWidth-100)+"px";
+  no.style.top  = Math.random()*(window.innerHeight-50)+"px";
+}
+
+function yes(){
+  document.body.innerHTML =
+  "<h1 style='color:white;'>❤️ Rakhi Khanduri said YES ❤️</h1>";
+}
+</script>
+</body>
+</html>
